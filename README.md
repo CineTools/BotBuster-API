@@ -1,13 +1,11 @@
-# CineFetch
-
-CineFetch is an asynchronous Python tool to fetch movie data from TMDb.
+## An asynchronous Python tool to fetch movie data from TMDb.
 
 ## Installation
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/n0sync/Cine-Fetch.git
-cd CineFetch
+git clone https://github.com/n0sync/BotBuster-API
+cd BotBuster-API
 ```
 
 2. Create a virtual environment:
